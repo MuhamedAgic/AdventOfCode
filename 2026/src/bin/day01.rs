@@ -3,7 +3,16 @@ use aoc::*;
 const DAY: u8 = 1;
 
 fn part_one(input: &str) -> u64 {
-    todo!()
+    let map = HashMap::new();
+    for line in input.lines() {
+        let num = parseInt();
+        if !map.contains(num) {
+            insert num
+        } else {
+            map.at(num) += 1;
+        }
+    }
+    return 3 max from map;
 }
 
 fn part_two(input: &str) -> u64 {
