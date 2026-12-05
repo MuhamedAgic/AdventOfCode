@@ -13,3 +13,4 @@ path = "src/lib.rs"
 # Each day is its own binary in src/bin/dayXX.rs, discovered automatically by cargo.
 
 [dependencies]
+itertools = "0.14"
